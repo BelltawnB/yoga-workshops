@@ -6,62 +6,84 @@ from datetime import datetime, timezone
 from html import escape
 from pathlib import Path
 
+ICON = "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23FDF5F0' stroke='%23C67B5C' stroke-width='2.5'/%3E%3Cpath d='M32 14c6 7 7 16 0 26c-7-10-6-19 0-26z' fill='%23C67B5C'/%3E%3Cpath d='M14 26c9 1 15 7 18 14c-9 1-16-5-18-14z' fill='%23E8C4B4'/%3E%3Cpath d='M50 26c-9 1-15 7-18 14c9 1 16-5 18-14z' fill='%23E8C4B4'/%3E%3Cpath d='M14 44h36' stroke='%237A9E87' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E"
+
 PAGE = """<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>__TITLE__</title>
+<title>△ Yoga Workshops</title>
+<link rel="icon" type="image/svg+xml" href="__ICON__">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#faf8f5;--card:#fff;--ink:#222;--mute:#6b6760;--line:#e6e1da;--acc:#5b7a5a;--new:#c0562b}
-@media (prefers-color-scheme:dark){:root{--bg:#161513;--card:#1f1e1b;--ink:#eee;--mute:#a39e95;--line:#34322e;--acc:#8fb08d;--new:#e3825a}}
-*{box-sizing:border-box}body{margin:0;font:15px/1.45 system-ui,-apple-system,Segoe UI,sans-serif;background:var(--bg);color:var(--ink)}
-header{padding:20px 16px 8px;max-width:880px;margin:auto}h1{font-size:22px;margin:0 0 4px}
-.meta{color:var(--mute);font-size:13px}.meta a{color:var(--acc)}
-.controls{position:sticky;top:0;background:var(--bg);padding:10px 16px;max-width:880px;margin:auto;display:flex;gap:8px;flex-wrap:wrap;border-bottom:1px solid var(--line);z-index:2}
-input,select{font:inherit;padding:7px 10px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink)}
-input{flex:1;min-width:160px}label{display:flex;align-items:center;gap:5px;font-size:13px;color:var(--mute)}
-main{max-width:880px;margin:auto;padding:8px 16px 40px}
-h2{font-size:14px;text-transform:uppercase;letter-spacing:.06em;color:var(--mute);margin:22px 0 8px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin:8px 0}
-.top{display:flex;gap:10px;align-items:baseline;flex-wrap:wrap}.date{font-weight:600;min-width:92px}
-.title{font-weight:600}.title a{color:inherit}.sub{color:var(--mute);font-size:13px;margin-top:3px}
-.sum{margin-top:5px}.tag{display:inline-block;font-size:11px;padding:1px 7px;border-radius:99px;border:1px solid var(--line);color:var(--mute);margin-right:4px}
-.new{background:var(--new);color:#fff;border-color:var(--new)}.verify{border-style:dashed}
-details{margin-top:30px;color:var(--mute);font-size:13px}details li{margin:2px 0}.empty{color:var(--mute);padding:30px 0;text-align:center}
+:root{--terra:#C67B5C;--terra-light:#E8C4B4;--terra-glow:#FDF5F0;--terra-deep:#B56A4A;--sage:#7A9E87;--ink:#2A2220;--ink-soft:#6B5D57;--cream:#FFF9F4;--bark:#3D2B22;--line:#EADFD6}
+*{box-sizing:border-box}body{margin:0;font:15px/1.45 Outfit,system-ui,sans-serif;background:var(--cream);color:var(--ink)}
+header,main,.controls{max-width:880px;margin:auto}header{padding:22px 16px 8px}
+h1{font-family:'DM Serif Display',serif;font-weight:400;color:var(--bark);font-size:30px;margin:0 0 4px}
+.meta{color:var(--ink-soft);font-size:13px}.meta a{color:var(--terra-deep)}
+.legend{margin-top:10px}.pill{display:inline-block;font-size:12px;font-weight:500;padding:2px 9px;border-radius:99px;color:var(--c);background:color-mix(in srgb,var(--c) 14%,white);border:1px solid color-mix(in srgb,var(--c) 35%,white);margin:0 4px 4px 0}
+button.pill{font-family:inherit;cursor:pointer}button.pill.off{opacity:.35}
+.controls{position:sticky;top:0;z-index:2;background:var(--cream);padding:8px 16px 10px;border-bottom:1px solid var(--line);display:flex;gap:8px;flex-wrap:wrap}
+.controls input,.controls select{font:inherit;padding:7px 10px;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink)}
+#q{flex:2;min-width:150px}.controls select{flex:1;min-width:0}
+.dates{display:flex;flex-basis:100%;gap:6px;align-items:center;flex-wrap:wrap}.dates label{font-size:13px;color:var(--ink-soft)}.dates input{flex:1;min-width:130px}
+.chip{font:13px Outfit,sans-serif;padding:5px 11px;border-radius:99px;border:1px solid var(--line);background:var(--terra-glow);color:var(--bark);cursor:pointer}.chip.on{background:var(--sage);color:#fff;border-color:var(--sage)}
+.chk{font-size:13px;color:var(--ink-soft);display:flex;align-items:center;gap:5px}
+main{padding:4px 16px 40px}.month{font-family:'DM Serif Display',serif;font-size:20px;color:var(--terra-deep);margin:22px 0 6px}
+.card{background:#fff;border:1px solid var(--line);border-left:5px solid var(--c);border-radius:12px;padding:12px 14px;margin:8px 0}
+.top{display:flex;gap:10px;align-items:baseline;flex-wrap:wrap}.date{font-weight:600;min-width:90px;color:var(--bark)}.title{font-weight:600}.title a{color:inherit;text-decoration-color:var(--terra-light)}
+.sub{color:var(--ink-soft);font-size:13px;margin-top:3px}.sum{margin-top:5px}.tags{margin-top:7px}
+.new{display:inline-block;background:var(--terra);color:#fff;font-size:11px;font-weight:600;padding:2px 8px;border-radius:99px;margin-right:4px}
+.verify{display:inline-block;font-size:11px;color:var(--ink-soft);border:1px dashed var(--ink-soft);padding:1px 7px;border-radius:99px}
+details{margin-top:30px;color:var(--ink-soft);font-size:13px}.empty{color:var(--ink-soft);padding:30px 0;text-align:center}
 </style></head><body>
 <header><h1>__TITLE__</h1>
-<div class="meta">Updated __UPDATED__ · <span id="count"></span> ·
-<a href="events.ics">Subscribe as calendar</a> · <a href="workshops.json">JSON</a></div></header>
+<div class="meta">Updated __UPDATED__ · <span id="count"></span> · <a href="events.ics">Subscribe as calendar</a></div>
+<div class="legend" id="legend"></div></header>
 <div class="controls">
 <input id="q" type="search" placeholder="Search title, teacher, studio…">
-<select id="cat"><option value="">All types</option></select>
 <select id="town"><option value="">All towns</option></select>
-<label><input id="onlynew" type="checkbox" style="min-width:0"> New only</label>
+<label class="chk"><input id="onlynew" type="checkbox"> New only</label>
+<div class="dates"><label>From</label><input type="date" id="from"><label>to</label><input type="date" id="to">
+<button class="chip" data-r="7">Next 7 days</button><button class="chip" data-r="wknd">This weekend</button><button class="chip" data-r="30">Next 30 days</button><button class="chip on" data-r="0">Any date</button></div>
 </div>
 <main id="list"></main>
 <main>__PROBLEMS__</main>
 <script>
 const EVENTS=__DATA__;
+const TYPES={"workshop":["#C67B5C","Workshop"],"sound bath / meditation":["#8E7CA8","Sound / meditation"],"series/course":["#7A9E87","Series / course"],"teacher training":["#3F6F82","Teacher training"],"retreat":["#C49A3A","Retreat"],"community / social":["#C27788","Community"],"kirtan / music":["#8A8F4E","Kirtan / music"],"other special event":["#9A8B82","Other"]};
+const col=c=>(TYPES[c]||TYPES["other special event"])[0], nm=c=>(TYPES[c]||[0,c])[1];
 const $=s=>document.querySelector(s);
 const esc=s=>(s||"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-const fill=(sel,vals)=>[...new Set(vals.filter(Boolean))].sort().forEach(v=>sel.insertAdjacentHTML("beforeend",`<option>${esc(v)}</option>`));
-fill($("#cat"),EVENTS.map(e=>e.category));fill($("#town"),EVENTS.map(e=>e.town));
+const off=new Set();
+const present=Object.keys(TYPES).filter(k=>EVENTS.some(e=>(TYPES[e.category]?e.category:"other special event")===k));
+$("#legend").innerHTML=present.map(k=>`<button class="pill" data-k="${k}" style="--c:${TYPES[k][0]}">${TYPES[k][1]}</button>`).join("");
+document.querySelectorAll("#legend .pill").forEach(b=>b.onclick=()=>{const k=b.dataset.k;off.has(k)?off.delete(k):off.add(k);b.classList.toggle("off");draw()});
+[...new Set(EVENTS.map(e=>e.town).filter(Boolean))].sort().forEach(v=>$("#town").insertAdjacentHTML("beforeend",`<option>${esc(v)}</option>`));
+const iso=d=>`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,"0")}-${String(d.getDate()).padStart(2,"0")}`;
 const fmt=d=>new Date(d+"T12:00:00").toLocaleDateString(undefined,{weekday:"short",month:"short",day:"numeric"});
 const month=d=>new Date(d+"T12:00:00").toLocaleDateString(undefined,{month:"long",year:"numeric"});
 function draw(){
- const q=$("#q").value.toLowerCase(),c=$("#cat").value,t=$("#town").value,n=$("#onlynew").checked;
- const rows=EVENTS.filter(e=>(!c||e.category===c)&&(!t||e.town===t)&&(!n||e.is_new)&&
+ const q=$("#q").value.toLowerCase(),t=$("#town").value,n=$("#onlynew").checked,f=$("#from").value,to=$("#to").value;
+ const rows=EVENTS.filter(e=>!off.has(TYPES[e.category]?e.category:"other special event")&&(!t||e.town===t)&&(!n||e.is_new)&&
+   (!f||(e.end_date||e.start_date)>=f)&&(!to||e.start_date<=to)&&
    (!q||[e.title,e.teacher,e.venue,e.summary,e.town].join(" ").toLowerCase().includes(q)));
  $("#count").textContent=rows.length+" events";
  let html="",cur="";
- for(const e of rows){const m=month(e.start_date);if(m!==cur){html+=`<h2>${m}</h2>`;cur=m}
+ for(const e of rows){const m=month(e.start_date);if(m!==cur){html+=`<div class="month">${m}</div>`;cur=m}
   const range=e.end_date&&e.end_date!==e.start_date?fmt(e.start_date)+" – "+fmt(e.end_date):fmt(e.start_date);
   const title=e.url?`<a href="${esc(e.url)}" target="_blank" rel="noopener">${esc(e.title)}</a>`:esc(e.title);
-  html+=`<div class="card"><div class="top"><span class="date">${range}</span><span class="title">${title}</span></div>
+  html+=`<div class="card" style="--c:${col(e.category)}"><div class="top"><span class="date">${range}</span><span class="title">${title}</span></div>
   <div class="sub">${[e.time,e.venue,e.town,e.teacher,e.price].filter(Boolean).map(esc).join(" · ")}</div>
   ${e.summary?`<div class="sum">${esc(e.summary)}</div>`:""}
-  <div style="margin-top:6px">${e.is_new?'<span class="tag new">NEW</span>':""}<span class="tag">${esc(e.category)}</span>${e.source==="web search"?'<span class="tag verify">found via web search — verify</span>':""}${e.source==="instagram"?'<span class="tag">instagram</span>':""}</div></div>`;}
+  <div class="tags">${e.is_new?'<span class="new">NEW</span>':""}<span class="pill" style="--c:${col(e.category)}">${esc(nm(e.category))}</span>${e.source==="web search"?' <span class="verify">via web search — verify</span>':""}</div></div>`;}
  $("#list").innerHTML=html||'<div class="empty">No events match.</div>';}
-["#q","#cat","#town","#onlynew"].forEach(s=>$(s).addEventListener("input",draw));draw();
+document.querySelectorAll(".chip").forEach(b=>b.onclick=()=>{const r=b.dataset.r,now=new Date();let f=new Date(now),t=new Date(now);
+ if(r==="0"){$("#from").value="";$("#to").value=""}
+ else if(r==="wknd"){const d=now.getDay();if(d!==0&&d!==6)f.setDate(now.getDate()+6-d);t=new Date(f);if(f.getDay()===6)t.setDate(f.getDate()+1);$("#from").value=iso(f);$("#to").value=iso(t)}
+ else{t.setDate(now.getDate()+ +r);$("#from").value=iso(f);$("#to").value=iso(t)}
+ document.querySelectorAll(".chip").forEach(x=>x.classList.toggle("on",x===b));draw()});
+["#from","#to"].forEach(s=>$(s).addEventListener("input",()=>document.querySelectorAll(".chip").forEach(x=>x.classList.remove("on"))));
+["#q","#town","#onlynew","#from","#to"].forEach(s=>$(s).addEventListener("input",draw));draw();
 </script></body></html>"""
 
 
@@ -99,7 +121,7 @@ def write_region(out_dir: Path, name: str, events: list[dict], problems: list[st
     if problems:
         prob_html = ("<details><summary>Sources with problems ({})</summary><ul>{}</ul></details>"
                      .format(len(problems), "".join(f"<li>{escape(p)}</li>" for p in problems)))
-    html = (PAGE.replace("__TITLE__", escape(name))
+    html = (PAGE.replace("__TITLE__", escape(name)).replace("__ICON__", ICON)
                 .replace("__UPDATED__", updated)
                 .replace("__PROBLEMS__", prob_html)
                 .replace("__DATA__", json.dumps(events, ensure_ascii=False).replace("</", "<\\/")))
@@ -113,6 +135,6 @@ def write_home(docs: Path, regions: list[dict]):
     items = "".join(f'<li><a href="{r["slug"]}/">{escape(r["name"])}</a></li>' for r in regions)
     (docs / "index.html").write_text(
         f'<!DOCTYPE html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
-        f'<title>Yoga workshops</title><body style="font:16px system-ui;max-width:600px;margin:40px auto;padding:0 16px">'
+        f'<title>△ Yoga Workshops</title><link rel="icon" type="image/svg+xml" href="{ICON}"><body style="font:16px system-ui;max-width:600px;margin:40px auto;padding:0 16px">'
         f'<h1>Yoga workshops</h1><ul>{items}</ul></body>', encoding="utf-8")
     (docs / ".nojekyll").write_text("")

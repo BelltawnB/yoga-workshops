@@ -46,7 +46,7 @@ EXTRACT_PROMPT = """Today is {today}. Below is text scraped from the website of 
 List every special event in the window {start} to {end}: workshops, retreats, teacher trainings,
 immersions, multi-week series or courses, sound baths, kirtan, meditation events, masterclasses,
 community events, and anything else that is not part of the regular weekly class timetable.
-Be broad — when in doubt, include it. Do NOT include ordinary recurring drop-in classes.
+Be broad about special events, but EXCLUDE the regular class timetable: any class that repeats weekly (e.g. 'Vinyasa Flow', 'Hot Power', 'CSX', 'Yin', 'Sculpt', 'Gentle Yoga' on a schedule), class packs, memberships, intro offers and free-week promos. A one-off themed or special class (e.g. a solstice flow, a workshop-length class with a guest teacher) counts. When unsure whether something is a regular class, leave it out.
 If no year is shown, infer the next occurrence after today. Skip anything outside the window.
 Use full absolute URLs when a link is shown. If there are none, call record_events with an empty list.
 
