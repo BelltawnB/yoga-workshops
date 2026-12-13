@@ -1,0 +1,53 @@
+name: Monthly yoga workshop update
+
+on:
+  schedule:
+    - cron: "17 11 1 * *"     # 1st of each month, ~6:17 AM Eastern
+  workflow_dispatch:           # "Run workflow" button for manual runs
+    inputs:
+      limit:
+        description: "Only check the first N studios (0 = all)"
+        default: "0"
+
+permissions:
+  contents: write
+
+concurrency: yoga-update
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install
+        run: |
+          pip install -r requirements.txt
+          python -m playwright install --with-deps chromium
+
+      - name: Find workshops
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          SMTP_HOST: ${{ secrets.SMTP_HOST }}
+          SMTP_PORT: ${{ secrets.SMTP_PORT }}
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_PASS: ${{ secrets.SMTP_PASS }}
+          EMAIL_TO: ${{ secrets.EMAIL_TO }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          PAGES_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}
+        run: python -m yogaws.run --limit "${{ github.event.inputs.limit || 0 }}"
+
+      - name: Publish
+        run: |
+          git config user.name "yoga-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add docs data
+          git diff --cached --quiet || git commit -m "Monthly update $(date +%Y-%m-%d)"
+          git push
