@@ -12,7 +12,8 @@ max_chars_per_studio: 40000        # text sent to the model per studio
 
 regions:
   - slug: triangle-nc
-    name: "Carrboro + 40 miles (Triangle, NC)"
+    name: "Yoga Workshops in the North Carolina Triangle"
+    subtitle: "Carrboro + 40 miles"
     enabled: true
     center: { lat: 35.9101, lon: -79.0753 }   # Carrboro
     radius_miles: 40
@@ -27,7 +28,8 @@ regions:
       - "yoga workshop Hillsborough Pittsboro Burlington Mebane {month_range}"
 
   - slug: bergstrasse-de
-    name: "Lorsch / Bergstraße + 40 miles (Germany)"
+    name: "Yoga Workshops an der Bergstraße"
+    subtitle: "Lorsch + 40 miles"
     enabled: false                  # flip to true when studios_csv is filled in
     center: { lat: 49.6539, lon: 8.5675 }     # Lorsch
     radius_miles: 40

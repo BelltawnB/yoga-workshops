@@ -147,7 +147,7 @@ class AI:
             f"Today is {today}. Find upcoming yoga-related special events (workshops, retreats, "
             f"teacher trainings, series, sound baths, kirtan, meditation events, community events) "
             f"between {start} and {end}, held within about {region['radius_miles']} miles of "
-            f"{region['name'].split('+')[0].strip()}. Search the web with queries like:\n- "
+            f"{region.get('subtitle', region['name']).split('+')[0].strip()}, {region['country']}. Search the web with queries like:\n- "
             + "\n- ".join(queries)
             + "\nInclude events by independent teachers and at non-studio venues. Only include "
               "events with a specific date in the window and a real source link. "

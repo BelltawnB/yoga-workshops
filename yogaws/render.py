@@ -6,7 +6,7 @@ from datetime import datetime, timezone
 from html import escape
 from pathlib import Path
 
-ICON = "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23FDF5F0' stroke='%23C67B5C' stroke-width='2.5'/%3E%3Cpath d='M32 14c6 7 7 16 0 26c-7-10-6-19 0-26z' fill='%23C67B5C'/%3E%3Cpath d='M14 26c9 1 15 7 18 14c-9 1-16-5-18-14z' fill='%23E8C4B4'/%3E%3Cpath d='M50 26c-9 1-15 7-18 14c9 1 16-5 18-14z' fill='%23E8C4B4'/%3E%3Cpath d='M14 44h36' stroke='%237A9E87' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E"
+ICON = "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23FDF5F0' stroke='%23C67B5C' stroke-width='2.5'/%3E%3Ccircle cx='40' cy='22' r='6' fill='%23E8C4B4'/%3E%3Cpath d='M12 48L32 16L52 48Z' fill='none' stroke='%23C67B5C' stroke-width='3.5' stroke-linejoin='round'/%3E%3Cpath d='M22 48L32 32L42 48Z' fill='%237A9E87'/%3E%3C/svg%3E"
 
 PAGE = """<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
@@ -18,7 +18,7 @@ PAGE = """<!DOCTYPE html>
 :root{--terra:#C67B5C;--terra-light:#E8C4B4;--terra-glow:#FDF5F0;--terra-deep:#B56A4A;--sage:#7A9E87;--ink:#2A2220;--ink-soft:#6B5D57;--cream:#FFF9F4;--bark:#3D2B22;--line:#EADFD6}
 *{box-sizing:border-box}body{margin:0;font:15px/1.45 Outfit,system-ui,sans-serif;background:var(--cream);color:var(--ink)}
 header,main,.controls{max-width:880px;margin:auto}header{padding:22px 16px 8px}
-h1{font-family:'DM Serif Display',serif;font-weight:400;color:var(--bark);font-size:30px;margin:0 0 4px}
+h1{font-family:'DM Serif Display',serif;font-weight:400;color:var(--bark);font-size:30px;line-height:1.15;margin:0 0 4px}.subtitle{font-size:17px;color:var(--terra-deep);font-weight:500;margin-bottom:6px}
 .meta{color:var(--ink-soft);font-size:13px}.meta a{color:var(--terra-deep)}
 .legend{margin-top:10px}.pill{display:inline-block;font-size:12px;font-weight:500;padding:2px 9px;border-radius:99px;color:var(--c);background:color-mix(in srgb,var(--c) 14%,white);border:1px solid color-mix(in srgb,var(--c) 35%,white);margin:0 4px 4px 0}
 button.pill{font-family:inherit;cursor:pointer}button.pill.off{opacity:.35}
@@ -37,6 +37,7 @@ main{padding:4px 16px 40px}.month{font-family:'DM Serif Display',serif;font-size
 details{margin-top:30px;color:var(--ink-soft);font-size:13px}.empty{color:var(--ink-soft);padding:30px 0;text-align:center}
 </style></head><body>
 <header><h1>__TITLE__</h1>
+<div class="subtitle">__SUBTITLE__</div>
 <div class="meta">Updated __UPDATED__ · <span id="count"></span> · <a href="events.ics">Subscribe as calendar</a></div>
 <div class="legend" id="legend"></div></header>
 <div class="controls">
@@ -114,14 +115,14 @@ def write_ics(path: Path, name: str, events: list[dict]):
     path.write_text("\r\n".join(lines) + "\r\n", encoding="utf-8")
 
 
-def write_region(out_dir: Path, name: str, events: list[dict], problems: list[str]):
+def write_region(out_dir: Path, name: str, events: list[dict], problems: list[str], subtitle: str = ""):
     out_dir.mkdir(parents=True, exist_ok=True)
     updated = datetime.now().strftime("%b %d, %Y")
     prob_html = ""
     if problems:
         prob_html = ("<details><summary>Sources with problems ({})</summary><ul>{}</ul></details>"
                      .format(len(problems), "".join(f"<li>{escape(p)}</li>" for p in problems)))
-    html = (PAGE.replace("__TITLE__", escape(name)).replace("__ICON__", ICON)
+    html = (PAGE.replace("__TITLE__", escape(name)).replace("__SUBTITLE__", escape(subtitle)).replace("__ICON__", ICON)
                 .replace("__UPDATED__", updated)
                 .replace("__PROBLEMS__", prob_html)
                 .replace("__DATA__", json.dumps(events, ensure_ascii=False).replace("</", "<\\/")))

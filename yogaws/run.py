@@ -212,7 +212,7 @@ def run_region(region, cfg, args, ai, browser):
     cutoff = (today - timedelta(days=400)).isoformat()
     save_json(seen_path, {k: v for k, v in seen.items() if v >= cutoff})
 
-    render.write_region(DOCS / region["slug"], region["name"], events, problems)
+    render.write_region(DOCS / region["slug"], region["name"], events, problems, region.get("subtitle", ""))
     print(f"Wrote {len(events)} events, {len(problems)} problems")
 
     if not args.no_email:
