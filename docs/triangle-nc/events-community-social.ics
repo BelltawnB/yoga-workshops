@@ -1,0 +1,119 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//yoga-workshops//EN
+X-WR-CALNAME:Yoga Workshops in the North Carolina Triangle: community / social
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:a0241dc00ffa@yoga-workshops
+DTSTAMP:20261213T190544Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:Sexy Second Sundays
+LOCATION:Club Era\, Durham
+DESCRIPTION:10:00 AM | USD 12 | A recurring-style themed social event at Club Era on the second Sunday.
+END:VEVENT
+BEGIN:VEVENT
+UID:01a126d96d97@yoga-workshops
+DTSTAMP:20261213T190544Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:The Interlude: One Year in Flow
+LOCATION:The Longleaf Hotel & Lounge\, Raleigh
+DESCRIPTION:4:00 PM | One Year in Flow celebratory yoga event at The Longleaf Hotel & Lounge in Raleigh.
+END:VEVENT
+BEGIN:VEVENT
+UID:051e921f28f0@yoga-workshops
+DTSTAMP:20261213T190544Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Circulo de Mujeres: Women's Circle hosted by Karla + Yanina
+LOCATION:The 360 Approach\, Durham
+DESCRIPTION:11:30 AM | Karla + Yanina | USD 39 | A women's circle gathering hosted by Karla and Yanina at The 360 Approach.
+END:VEVENT
+BEGIN:VEVENT
+UID:670222deb28a@yoga-workshops
+DTSTAMP:20261213T190544Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Yule at the Grove: A Winter Solstice Celebration
+LOCATION:Pittsboro Yoga\, Pittsboro
+DESCRIPTION:4:00-5:30 PM | Mystic Garden Grove | Winter solstice gathering hosted by Mystic Garden Grove with a seasonal craft using dried orange slices\, welcoming longer days. | https://visitpittsboro.com/venue/pittsboro-yoga/
+URL:https://visitpittsboro.com/venue/pittsboro-yoga/
+END:VEVENT
+BEGIN:VEVENT
+UID:ff705e9ce2e5@yoga-workshops
+DTSTAMP:20261213T190544Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Boxing Day @ The Plant
+LOCATION:The Plant\, Pittsboro
+DESCRIPTION:2:00-6:00 PM | Boxing Day event at The Plant listed on the community events calendar. | https://visitpittsboro.com/events/
+URL:https://visitpittsboro.com/events/
+END:VEVENT
+BEGIN:VEVENT
+UID:c1fdb2239b15@yoga-workshops
+DTSTAMP:20261213T190544Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:Cultivate and Radiate Peace: Monthly Community Qigong Gathering
+LOCATION:Pittsboro Yoga\, Pittsboro
+DESCRIPTION:6:30-7:30 PM | Monthly last-Sunday qigong gathering combining gentle movement\, breathwork\, and intention\; open to beginners and experienced practitioners. | https://visitpittsboro.com/venue/pittsboro-yoga/
+URL:https://visitpittsboro.com/venue/pittsboro-yoga/
+END:VEVENT
+BEGIN:VEVENT
+UID:a25c0ab47c54@yoga-workshops
+DTSTAMP:20261213T190544Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Intentional NYE Gathering
+LOCATION:Durham Friends Meeting (Quakers)\, Durham
+DESCRIPTION:2:00 PM | An intentional New Year's Eve gathering at Durham Friends Meeting (Quakers).
+END:VEVENT
+BEGIN:VEVENT
+UID:7b946dac23b4@yoga-workshops
+DTSTAMP:20261213T190544Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:New Year's Eve 2026 @ The Plant
+LOCATION:The Plant\, Pittsboro
+DESCRIPTION:New Year's Eve celebration at The Plant\, where Pittsboro Yoga is located\; details listed on the community events calendar. | https://visitpittsboro.com/events/
+URL:https://visitpittsboro.com/events/
+END:VEVENT
+BEGIN:VEVENT
+UID:29e8c94aa5d1@yoga-workshops
+DTSTAMP:20261213T190544Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270314
+SUMMARY:First Friday Free Flow
+LOCATION:The Yoga Loft\, Wake Forest
+DESCRIPTION:Free | Free 60-minute beginner-friendly community class on select First Fridays\; watch the studio channels for upcoming dates.
+END:VEVENT
+BEGIN:VEVENT
+UID:3b90ad615006@yoga-workshops
+DTSTAMP:20261213T190544Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:Bull City Yoga Festival Black Tie / Sneaker Ball Fundraiser
+LOCATION:Mr. Lincoln\, Durham
+DESCRIPTION:5:00 PM | A black tie or sneaker ball fundraiser for the Bull City Yoga Festival.
+END:VEVENT
+BEGIN:VEVENT
+UID:85aff69a3a6f@yoga-workshops
+DTSTAMP:20261213T190544Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:PUPPY YOGA with Blazin' Trails Bottle Babies @ Crank Arm - RALEIGH
+LOCATION:Crank Arm\, Raleigh
+DESCRIPTION:10:30 AM | Puppy yoga event with Blazin' Trails Bottle Babies at Crank Arm in Raleigh.
+END:VEVENT
+BEGIN:VEVENT
+UID:c282282b9fc7@yoga-workshops
+DTSTAMP:20261213T190544Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Cultivate and Radiate Peace: Monthly Community Qigong Gathering
+LOCATION:Pittsboro Yoga\, Pittsboro
+DESCRIPTION:6:30-7:30 PM | Monthly last-Sunday qigong gathering combining gentle movement\, breathwork\, and intention\; open to beginners and experienced practitioners. | https://visitpittsboro.com/venue/pittsboro-yoga/
+URL:https://visitpittsboro.com/venue/pittsboro-yoga/
+END:VEVENT
+END:VCALENDAR

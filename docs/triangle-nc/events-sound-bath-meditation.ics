@@ -1,0 +1,193 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//yoga-workshops//EN
+X-WR-CALNAME:Yoga Workshops in the North Carolina Triangle: sound bath / meditation
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:bc6affa56182@yoga-workshops
+DTSTAMP:20261213T190544Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20270314
+SUMMARY:Moon Ceremonies with Sylvie
+LOCATION:The Yoga Loft\, Wake Forest
+DESCRIPTION:Sylvie | Recurring new and full moon ceremonies with breath\, movement\, meditation\, reflection and sound\; specific dates not listed on page.
+END:VEVENT
+BEGIN:VEVENT
+UID:7a78f1679c42@yoga-workshops
+DTSTAMP:20261213T190544Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:RAYS HEALING Session-Reiki-Aromatherapy-Yoga (Restorative) - Sound Healing
+LOCATION:700 Exposition Place\, Suite 105\, Raleigh
+DESCRIPTION:1:00 PM | Healing session combining Reiki\, aromatherapy\, restorative yoga and sound healing at 700 Exposition Place\, Raleigh.
+END:VEVENT
+BEGIN:VEVENT
+UID:2d6583de0109@yoga-workshops
+DTSTAMP:20261213T190544Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:Sacred Pause - Beyond the Monkey Mind
+LOCATION:Raleigh Aikikai\, Raleigh
+DESCRIPTION:2:00 PM | USD 28 | Sacred Pause meditation/yoga session at Raleigh Aikikai exploring beyond the monkey mind.
+END:VEVENT
+BEGIN:VEVENT
+UID:97cc69a35392@yoga-workshops
+DTSTAMP:20261213T190544Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:Sound Ceremony
+LOCATION:Serasana Holly Springs\, Holly Springs
+DESCRIPTION:5:00-6:30 PM | Garth Robertson | A 90-minute sound ceremony led by Garth Robertson at Serasana Holly Springs\, listed under Other Workshops. | https://serasana.com/yoga-holly-springs/
+URL:https://serasana.com/yoga-holly-springs/
+END:VEVENT
+BEGIN:VEVENT
+UID:c15342a5415b@yoga-workshops
+DTSTAMP:20261213T190544Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:Yoga Nidra (Yogic Sleep)
+LOCATION:Current Wellness\, Raleigh
+DESCRIPTION:5:30-6:30 PM | A guided yoga nidra session at Current Wellness for deep relaxation\, 5:30 to 6:30 pm. | https://currentwellnessraleigh.com/our-events/
+URL:https://currentwellnessraleigh.com/our-events/
+END:VEVENT
+BEGIN:VEVENT
+UID:cf2971fffd70@yoga-workshops
+DTSTAMP:20261213T190544Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Guided Meditation & Reiki Circle
+LOCATION:Current Wellness\, Raleigh
+DESCRIPTION:A guided meditation and Reiki circle at Current Wellness in downtown Raleigh. | https://currentwellnessraleigh.com/our-events/
+URL:https://currentwellnessraleigh.com/our-events/
+END:VEVENT
+BEGIN:VEVENT
+UID:645b9590cadc@yoga-workshops
+DTSTAMP:20261213T190544Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:MY Sound Bath + Restore - Durham
+LOCATION:Midtown Yoga Durham\, Durham
+DESCRIPTION:6:30-7:45 PM | Candlelit sound bath paired with a supported restorative practice using props to relax the nervous system at Midtown Yoga Durham.
+END:VEVENT
+BEGIN:VEVENT
+UID:971724d26292@yoga-workshops
+DTSTAMP:20261213T190544Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:MY Sound Bath Meditation Experience - Richmond
+LOCATION:Midtown Yoga Richmond\, Richmond
+DESCRIPTION:7:00-8:15 PM | Candlelit sound bath meditation designed to relax the mind and bring deep relaxation at Midtown Yoga Richmond.
+END:VEVENT
+BEGIN:VEVENT
+UID:e7e97a668033@yoga-workshops
+DTSTAMP:20261213T190544Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Nervous System Reset: Rest & Regulate
+LOCATION:The Yoga Loft\, Wake Forest
+DESCRIPTION:6:00-7:30 PM | Nicole | $35 | Ninety minutes of yin\, breathwork\, sound healing and yoga nidra to shift out of survival mode and back into safety.
+END:VEVENT
+BEGIN:VEVENT
+UID:79be92e187e6@yoga-workshops
+DTSTAMP:20261213T190544Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Deep Listening: An Afternoon of Harp & Meditation
+LOCATION:Recess Yoga Carrboro\, Carrboro
+DESCRIPTION:2-3:30pm | Kelly Reidy & Tom Sowders | $35 | Guided movement and meditation followed by extended group meditation accompanied by live improvisational harp.
+END:VEVENT
+BEGIN:VEVENT
+UID:5347dfe1fb36@yoga-workshops
+DTSTAMP:20261213T190544Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Sound Bath for Deep Relaxation
+LOCATION:Dancing Moon Books & Gifts\, Raleigh
+DESCRIPTION:11:30 AM | USD 33 | Sound bath for deep relaxation hosted at Dancing Moon Books & Gifts in Raleigh.
+END:VEVENT
+BEGIN:VEVENT
+UID:e89dea2f8f38@yoga-workshops
+DTSTAMP:20261213T190544Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:Deep Rest: Winter Solstice Restorative Sound Bath
+LOCATION:Current Wellness\, Raleigh
+DESCRIPTION:5:00 PM | USD 25 | Winter solstice restorative sound bath at Current Wellness in Raleigh.
+END:VEVENT
+BEGIN:VEVENT
+UID:a78942907516@yoga-workshops
+DTSTAMP:20261213T190544Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:Kundalini Yoga and Sound Healing Workshop
+LOCATION:Carrboro Yoga Company\, Carrboro
+DESCRIPTION:1:00-2:30 PM | Amanda May | $40.00 | All-levels workshop combining Kundalini yoga\, breathwork\, and a gong sound bath\; proceeds donated to TABLE. | https://app.wellnessliving.com/rs/event/carolinayogacompany?k_business=130621&k_class_tab=38335
+URL:https://app.wellnessliving.com/rs/event/carolinayogacompany?k_business=130621&k_class_tab=38335
+END:VEVENT
+BEGIN:VEVENT
+UID:0b733edb413e@yoga-workshops
+DTSTAMP:20261213T190544Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:Winter Solstice Celebration-Dual Sound Bath with Cacao and Intention Setting
+LOCATION:700 Exposition Place\, Suite 105\, Raleigh
+DESCRIPTION:2:00 PM | Dual sound bath with cacao and intention setting to celebrate the winter solstice at 700 Exposition Place\, Raleigh.
+END:VEVENT
+BEGIN:VEVENT
+UID:8853841413a0@yoga-workshops
+DTSTAMP:20261213T190544Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:Harmonic Flow: Movement to Stillness (Yoga + Violin & Cello)
+LOCATION:13219 Boyce Mill Road\, Durham\, NC 27703\, Durham
+DESCRIPTION:6:30 PM | A yoga session combined with live violin and cello music\, moving from movement to stillness.
+END:VEVENT
+BEGIN:VEVENT
+UID:8baef4b59bc2@yoga-workshops
+DTSTAMP:20261213T190544Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Winter Solstice: Yoga Nidra + Sound Journey
+LOCATION:Bull City Yoga Festival Studio\, Durham
+DESCRIPTION:6:00 PM | Free | A winter solstice yoga nidra session paired with a guided sound journey at Bull City Yoga Festival Studio.
+END:VEVENT
+BEGIN:VEVENT
+UID:6678f6ef7e4a@yoga-workshops
+DTSTAMP:20261213T190544Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:Free Sound Bath in Durham | Midweek Sound Reset (monthly)
+LOCATION:The Maat Gathering Place of Healing\, Durham
+DESCRIPTION:6:30 PM | She Healz Wellness | Free | Monthly free community sound bath hosted by She Healz Wellness\; listing shows Jan 6 plus 14 additional dates. | https://www.eventbrite.com/d/nc--raleigh/community-yoga-and-sound-bath/
+URL:https://www.eventbrite.com/d/nc--raleigh/community-yoga-and-sound-bath/
+END:VEVENT
+BEGIN:VEVENT
+UID:241799fe24c3@yoga-workshops
+DTSTAMP:20261213T190544Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Sound Bath at Walnut Hill
+LOCATION:Walnut Hill Events\, Raleigh
+DESCRIPTION:7:00-8:00 PM | $20 early bird / $25 general / $30 door | Candlelit 60-minute sound healing experience focused on grounding and rest to ease into the new year\; bring mat and blankets. | https://events.humanitix.com/sound-bath-at-walnut-hill-jan-2027
+URL:https://events.humanitix.com/sound-bath-at-walnut-hill-jan-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:e9602c9a7a78@yoga-workshops
+DTSTAMP:20261213T190544Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Full Moon Restorative Yoga + Sound
+LOCATION:Yoga Off East\, American Tobacco Campus\, Bay 5\, Durham
+DESCRIPTION:Leslie A\, Jaclyn J | Starting at $50.00 | Full moon restorative yoga paired with sound bath experience at Yoga Off East. | https://www.yogaoffeast.com/events
+URL:https://www.yogaoffeast.com/events
+END:VEVENT
+BEGIN:VEVENT
+UID:78d2ff0bb7f9@yoga-workshops
+DTSTAMP:20261213T190544Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:Soul Care + Sound
+LOCATION:Bliss Body Yoga\, Raleigh
+DESCRIPTION:Karley S | $40 | In-person sound bath session titled Soul Care + Sound\, led by Karley S.
+END:VEVENT
+END:VCALENDAR

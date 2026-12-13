@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//yoga-workshops//EN
+X-WR-CALNAME:Yoga Workshops in the North Carolina Triangle: kirtan / music
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:deac4cc7525a@yoga-workshops
+DTSTAMP:20261213T190544Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:Unisong: Guided Song Circle (Durham)
+LOCATION:1809 Chapel Hill Rd\, Durham
+DESCRIPTION:6:30 PM | Free | A guided song circle in Durham\, with singing as a communal meditative practice.
+END:VEVENT
+END:VCALENDAR

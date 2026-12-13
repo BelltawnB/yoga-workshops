@@ -1,0 +1,168 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//yoga-workshops//EN
+X-WR-CALNAME:Yoga Workshops in the North Carolina Triangle: series/course
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:5325b79eed9b@yoga-workshops
+DTSTAMP:20261213T190544Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261215
+SUMMARY:Meditation Club
+LOCATION:Shala Yoga Studio\, 819 Broad St.\, Durham
+DESCRIPTION:6:00-7:30 PM | Jarret Levine | Shala Members $45 / Non-members $55 | Ongoing Monday meditation series covering philosophy of stillness practice and community sitting\; current session runs Nov 30 to Dec 14\, with ongoing Monday meetings listed. | https://www.108yogalove.com/meditation-club-series
+URL:https://www.108yogalove.com/meditation-club-series
+END:VEVENT
+BEGIN:VEVENT
+UID:5b0da25368ff@yoga-workshops
+DTSTAMP:20261213T190544Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Kids Club December: Tiny Yogis (Ages 3–5)
+LOCATION:Carrboro Yoga Company\, Carrboro
+DESCRIPTION:1:00-1:30 PM | Helen Dombalis | $40.00 per session | Drop-in 30-minute preschool yoga class for ages 3–5 with caregiver participation\, led by Helen Dombalis. | https://app.wellnessliving.com/rs/event/carolinayogacompany?k_business=130621&k_class_tab=38335
+URL:https://app.wellnessliving.com/rs/event/carolinayogacompany?k_business=130621&k_class_tab=38335
+END:VEVENT
+BEGIN:VEVENT
+UID:f5bb8b2058c9@yoga-workshops
+DTSTAMP:20261213T190544Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20270123
+SUMMARY:Postpartum Yoga: Reconnect\, Restore & Rebuild
+LOCATION:Carrboro Yoga Company\, Carrboro
+DESCRIPTION:1:00-2:00 PM | Neda and Alexis Besosa | $120.00 ($25.00 per session) | Six-week postpartum yoga series for new moms and birth parents\, focusing on core\, pelvic stability\, breathwork\, and community. | https://app.wellnessliving.com/rs/event/carolinayogacompany?k_business=130621&k_class_tab=38335
+URL:https://app.wellnessliving.com/rs/event/carolinayogacompany?k_business=130621&k_class_tab=38335
+END:VEVENT
+BEGIN:VEVENT
+UID:e43df6d99a35@yoga-workshops
+DTSTAMP:20261213T190544Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Kids Club December: Growing Yogis (Ages 5–11)
+LOCATION:Carrboro Yoga Company\, Carrboro
+DESCRIPTION:3:00-3:45 PM | Helen Dombalis | $66.00 ($22.00 per session) | Weekly 45-minute elementary yoga series for ages 5–11 without caregivers\, focusing on movement\, mindfulness\, and breath. | https://app.wellnessliving.com/rs/event/carolinayogacompany?k_business=130621&k_class_tab=38335
+URL:https://app.wellnessliving.com/rs/event/carolinayogacompany?k_business=130621&k_class_tab=38335
+END:VEVENT
+BEGIN:VEVENT
+UID:4a2e0410759d@yoga-workshops
+DTSTAMP:20261213T190544Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:Restorative Yoga with Eva
+LOCATION:Pittsboro Yoga\, Pittsboro
+DESCRIPTION:6:30-7:30 PM | Eva | Monthly restorative yoga on the fourth Wednesday\, focusing on supported poses\, stillness\, and breathwork for deep relaxation. | https://visitpittsboro.com/venue/pittsboro-yoga/
+URL:https://visitpittsboro.com/venue/pittsboro-yoga/
+END:VEVENT
+BEGIN:VEVENT
+UID:e8ebf34e0595@yoga-workshops
+DTSTAMP:20261213T190544Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270209
+SUMMARY:6-Week Beginners Yoga Series
+LOCATION:Bliss Body Yoga\, Raleigh
+DESCRIPTION:Mondays 7:15 PM | Allison W | $135 | Six-week in-person beginners yoga series teaching fundamentals\, breathwork\, and relaxation\, taught by Allison W. | https://blissbody-yoga.com/beginner-series/
+URL:https://blissbody-yoga.com/beginner-series/
+END:VEVENT
+BEGIN:VEVENT
+UID:de95ac8c88ae@yoga-workshops
+DTSTAMP:20261213T190544Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270128
+SUMMARY:Yoga Fundamentals: A Fresh Start
+LOCATION:Yoga Off East\, American Tobacco Campus\, Bay 5\, Durham
+DESCRIPTION:Emma G | Starting at $50.00 | Multi-week yoga fundamentals course running January 6 to 27\, 2027 at Yoga Off East. | https://www.yogaoffeast.com/events
+URL:https://www.yogaoffeast.com/events
+END:VEVENT
+BEGIN:VEVENT
+UID:6cb93c15db55@yoga-workshops
+DTSTAMP:20261213T190544Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270208
+SUMMARY:Prenatal Yoga Sunday 5-Week Series
+LOCATION:Bliss Body Yoga\, Raleigh
+DESCRIPTION:Bliss Body Yoga | $115 | Five-week prenatal yoga series offered in-person and via livestream.
+END:VEVENT
+BEGIN:VEVENT
+UID:1375ea066a1a@yoga-workshops
+DTSTAMP:20261213T190544Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270217
+SUMMARY:Roots & Wings: Fundamentals and Next Steps January 2027
+LOCATION:Carrboro Yoga Company\, Carrboro
+DESCRIPTION:6:00-7:15 PM | Diana Newton | Six-week small-group fundamentals series covering yoga basics\, props\, philosophy\, and studio class guidance. | https://app.wellnessliving.com/rs/event/carrboroyoga?k_business=130621&k_class_tab=33335&uid=0&id_class_tab=2
+URL:https://app.wellnessliving.com/rs/event/carrboroyoga?k_business=130621&k_class_tab=33335&uid=0&id_class_tab=2
+END:VEVENT
+BEGIN:VEVENT
+UID:d45f7ed2ff9e@yoga-workshops
+DTSTAMP:20261213T190544Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270211
+SUMMARY:Baby & Me 5-Week Series: Newborns to Pre-Crawlers
+LOCATION:Bliss Body Yoga\, Raleigh
+DESCRIPTION:Jen D | $110 | Five-week in-person parent-baby yoga series for newborns to pre-crawlers\, led by Jen D.
+END:VEVENT
+BEGIN:VEVENT
+UID:2b555bd2dc80@yoga-workshops
+DTSTAMP:20261213T190544Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270211
+SUMMARY:Prenatal Yoga Wednesday 5-Week Series
+LOCATION:Bliss Body Yoga\, Raleigh
+DESCRIPTION:Ellie M | $115 | Five-week prenatal yoga series offered in-person and via livestream\, led by Ellie M.
+END:VEVENT
+BEGIN:VEVENT
+UID:ab3da6d1f19e@yoga-workshops
+DTSTAMP:20261213T190544Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270311
+SUMMARY:Kids Yoga 8-Week Series for 5-10 Year Olds
+LOCATION:Bliss Body Yoga\, Raleigh
+DESCRIPTION:Julia V | $160 | Eight-week in-person kids yoga series for ages 5-10\, led by Julia V.
+END:VEVENT
+BEGIN:VEVENT
+UID:5a49366fcddf@yoga-workshops
+DTSTAMP:20261213T190544Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:Restorative Yoga with Eva
+LOCATION:Pittsboro Yoga\, Pittsboro
+DESCRIPTION:6:30-7:30 PM | Eva | Monthly restorative yoga on the fourth Wednesday\, focusing on supported poses\, stillness\, and breathwork for deep relaxation. | https://visitpittsboro.com/venue/pittsboro-yoga/
+URL:https://visitpittsboro.com/venue/pittsboro-yoga/
+END:VEVENT
+BEGIN:VEVENT
+UID:5b3fcbc4b211@yoga-workshops
+DTSTAMP:20261213T190544Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270323
+SUMMARY:6-Week Beginners Yoga Series
+LOCATION:Bliss Body Yoga\, Raleigh
+DESCRIPTION:Rochelle E | $135 | Six-week in-person beginners yoga series taught by Rochelle E.
+END:VEVENT
+BEGIN:VEVENT
+UID:0916863212ff@yoga-workshops
+DTSTAMP:20261213T190544Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270322
+SUMMARY:Prenatal Yoga Sunday 5-Week Series
+LOCATION:Bliss Body Yoga\, Raleigh
+DESCRIPTION:Chloe O | $115 | Five-week prenatal yoga series offered in-person and via livestream\, led by Chloe O.
+END:VEVENT
+BEGIN:VEVENT
+UID:eb2b75189283@yoga-workshops
+DTSTAMP:20261213T190544Z
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270325
+SUMMARY:Baby & Me 5-Week Series: Newborns to Pre-Crawlers
+LOCATION:Bliss Body Yoga\, Raleigh
+DESCRIPTION:Jen D | $110 | Five-week in-person parent-baby yoga series for newborns to pre-crawlers\, led by Jen D.
+END:VEVENT
+BEGIN:VEVENT
+UID:db04c194a39a@yoga-workshops
+DTSTAMP:20261213T190544Z
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270325
+SUMMARY:Prenatal Yoga Wednesday 5-Week Series
+LOCATION:Bliss Body Yoga\, Raleigh
+DESCRIPTION:Ellie M | $115 | Five-week prenatal yoga series offered in-person and via livestream\, led by Ellie M.
+END:VEVENT
+END:VCALENDAR

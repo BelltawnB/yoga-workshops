@@ -1,0 +1,123 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//yoga-workshops//EN
+X-WR-CALNAME:Yoga Workshops in the North Carolina Triangle: other special event
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:10b1e9c00f1a@yoga-workshops
+DTSTAMP:20261213T190544Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:All Genders Clothing Optional Yoga with Father Disco
+LOCATION:Club ERA\, Durham
+DESCRIPTION:10:00 AM | Father Disco | A clothing optional yoga session with Father Disco at Club ERA.
+END:VEVENT
+BEGIN:VEVENT
+UID:3eb4a0ca4a50@yoga-workshops
+DTSTAMP:20261213T190544Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261228
+SUMMARY:Stretching & Meditation with Horses: Sundays in December
+LOCATION:Planet Peace Farm\, Raleigh
+DESCRIPTION:4:00 PM | Free | Stretching and meditation sessions with horses at Planet Peace Farm on December Sundays at 4 PM.
+END:VEVENT
+BEGIN:VEVENT
+UID:c1bb82e5228f@yoga-workshops
+DTSTAMP:20261213T190544Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:Yoga at Zinc House Winery
+LOCATION:Zinc House Winery & Brewery\, Durham
+DESCRIPTION:11:30 AM | A special yoga session held at Zinc House Winery & Brewery.
+END:VEVENT
+BEGIN:VEVENT
+UID:dc9b3b3d5618@yoga-workshops
+DTSTAMP:20261213T190544Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261231
+SUMMARY:Stretching & Meditation with Horses: Wednesdays in December
+LOCATION:Planet Peace Farm\, Raleigh
+DESCRIPTION:1:00 PM | Free | Stretching and meditation sessions with horses at Planet Peace Farm on December Wednesdays at 1 PM.
+END:VEVENT
+BEGIN:VEVENT
+UID:0ec907bc132b@yoga-workshops
+DTSTAMP:20261213T190544Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Men's Clothing Optional Yoga Thursdays
+LOCATION:Radical Healing\, Durham
+DESCRIPTION:7:00 PM | Free | A men's clothing optional yoga session at Radical Healing.
+END:VEVENT
+BEGIN:VEVENT
+UID:80ab71855424@yoga-workshops
+DTSTAMP:20261213T190544Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Goat Yoga
+LOCATION:1923 Shaw Rd.\, Durham\, NC 27704\, Durham
+DESCRIPTION:11:00 AM | A goat yoga session at 1923 Shaw Rd.\, Durham.
+END:VEVENT
+BEGIN:VEVENT
+UID:2f08864742e2@yoga-workshops
+DTSTAMP:20261213T190544Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Goat Yoga (Lots of goat snuggles)
+LOCATION:Avery Family Farm\, Durham
+DESCRIPTION:12:00 PM | USD 25 | A special goat yoga session at Avery Family Farm with goat snuggles.
+END:VEVENT
+BEGIN:VEVENT
+UID:908cfeaf83ff@yoga-workshops
+DTSTAMP:20261213T190544Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:Winter Solstice Candlelight Class
+LOCATION:The Yoga Loft\, Wake Forest
+DESCRIPTION:6:00-7:15 PM | Whitney & Sylvie | Members and class packs welcome\, or $25 drop-in | Seventy-five minute candlelit practice with Whitney and Sylvie marking the longest night of the year.
+END:VEVENT
+BEGIN:VEVENT
+UID:dac47b848186@yoga-workshops
+DTSTAMP:20261213T190544Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:Christmas Eve Balance
+LOCATION:The Yoga Loft\, Wake Forest
+DESCRIPTION:12:00-1:15 PM | Sylvie | Members and class packs welcome\, or $25 drop-in | Seventy-five minute vinyasa softening into yin with Sylvie\, a restorative pause before the holiday.
+END:VEVENT
+BEGIN:VEVENT
+UID:92cd8da66afb@yoga-workshops
+DTSTAMP:20261213T190544Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:New Year's Eve Mala
+LOCATION:Bliss Body Yoga\, Raleigh
+DESCRIPTION:Karley S | Pricing starts at $30.00 | New Year's Eve Mala session at Bliss Body Yoga\, offered in-person and via livestream\, led by Karley S.
+END:VEVENT
+BEGIN:VEVENT
+UID:e3d90064bd31@yoga-workshops
+DTSTAMP:20261213T190544Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:Self-Care Sunday: Yoga
+LOCATION:The Chapel At Dix Park\, Raleigh
+DESCRIPTION:3:30 PM | Free | Free Sunday yoga session at The Chapel at Dix Park in Raleigh.
+END:VEVENT
+BEGIN:VEVENT
+UID:d4bf24eaf2b9@yoga-workshops
+DTSTAMP:20261213T190544Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:SweatWorking
+LOCATION:6909 Glenwood Ave\, Suite 108\, Raleigh
+DESCRIPTION:2:00 PM | SweatWorking event at 6909 Glenwood Ave Suite 108\, Raleigh.
+END:VEVENT
+BEGIN:VEVENT
+UID:56d3bab7fb17@yoga-workshops
+DTSTAMP:20261213T190544Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Chair Yoga (Adults 55+)
+LOCATION:The Chapel At Dix Park\, Raleigh
+DESCRIPTION:10:00 AM | Free | Free chair yoga session for adults 55+ at The Chapel at Dix Park\, with multiple dates.
+END:VEVENT
+END:VCALENDAR

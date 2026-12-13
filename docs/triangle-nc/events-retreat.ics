@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//yoga-workshops//EN
+X-WR-CALNAME:Yoga Workshops in the North Carolina Triangle: retreat
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:13ccb44a83f4@yoga-workshops
+DTSTAMP:20261213T190544Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:Fall Yoga Retreat at The Lodge at Smoky Cove
+LOCATION:The Lodge at Smoky Cove\, Blue Ridge Mountains (Smoky Cove\, western NC)
+DESCRIPTION:Lisa (host) | Shared $1199 / Semi-Private $1299 (early bird\; price rises after September 1st)\; additional spouse $695\; massage add-on $100 | Mountain yoga retreat at the historic Lodge at Smoky Cove in the Blue Ridge Mountains with yoga\, meditation\, workshops\, meals and free time\; dates not shown on page. | https://omshantiyoga.org/yoga-retreat
+URL:https://omshantiyoga.org/yoga-retreat
+END:VEVENT
+BEGIN:VEVENT
+UID:f8b8309c96b7@yoga-workshops
+DTSTAMP:20261213T190544Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Exhale 2026\, Inhale 2027
+LOCATION:Shala Yoga Studio\, 819 Broad St.\, Durham
+DESCRIPTION:1:00-4:00 PM | $40 Member / $45 Non-member | Mini start-of-year retreat with asana\, reflection\, kirtan and a ritual fire offering to set a sankalpa for the new year. | https://www.108yogalove.com/exhale-inhale-27
+URL:https://www.108yogalove.com/exhale-inhale-27
+END:VEVENT
+BEGIN:VEVENT
+UID:6a63a32d5b6c@yoga-workshops
+DTSTAMP:20261213T190544Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270221
+SUMMARY:Agua Sagrada Yoga Retreat in Nicaragua
+LOCATION:Hide & Seek Resort\, Popoyo Beach\, Nicaragua
+DESCRIPTION:Christine | Single occupancy king ensuite $4\,900\; double occupancy king ensuite $3\,500 per person\; community room $2\,950 (sold out\, waitlist) | Six-night yoga and meditation retreat at Hide & Seek Resort in Popoyo Beach\, Nicaragua\, with daily classes taught by Christine\, plus massages\, sauna\, and excursions. | https://earthyogastudio.com/retreats
+URL:https://earthyogastudio.com/retreats
+END:VEVENT
+END:VCALENDAR

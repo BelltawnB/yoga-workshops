@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import json
+import re
 from datetime import datetime, timezone
 from html import escape
 from pathlib import Path
@@ -38,7 +39,7 @@ details{margin-top:30px;color:var(--ink-soft);font-size:13px}.empty{color:var(--
 </style></head><body>
 <header><h1>__TITLE__</h1>
 <div class="subtitle">__SUBTITLE__</div>
-<div class="meta">Updated __UPDATED__ · <span id="count"></span> · Add to your calendar: <a id="gcal" href="events.ics" target="_blank" rel="noopener">Google</a> · <a id="acal" href="events.ics">Apple / Outlook</a></div>
+<div class="meta">Updated __UPDATED__ · <span id="count"></span> · <span id="cal"></span></div>
 <div class="legend" id="legend"></div></header>
 <div class="controls">
 <input id="q" type="search" placeholder="Search title, teacher, studio…">
@@ -58,10 +59,15 @@ const esc=s=>(s||"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'
 const sel=new Set();
 const present=Object.keys(TYPES).filter(k=>EVENTS.some(e=>(TYPES[e.category]?e.category:"other special event")===k));
 $("#legend").innerHTML=present.map(k=>`<button class="pill" data-k="${k}" style="--c:${TYPES[k][0]}">${TYPES[k][1]}</button>`).join("")+`<button class="pill all" hidden>Show all types</button>`;
-function syncLegend(){const L=$("#legend");L.classList.toggle("picking",sel.size>0);L.querySelectorAll(".pill[data-k]").forEach(b=>b.classList.toggle("sel",sel.has(b.dataset.k)));L.querySelector(".all").hidden=!sel.size}
+function syncLegend(){const L=$("#legend");L.classList.toggle("picking",sel.size>0);L.querySelectorAll(".pill[data-k]").forEach(b=>b.classList.toggle("sel",sel.has(b.dataset.k)));L.querySelector(".all").hidden=!sel.size;syncCal()}
 document.querySelectorAll("#legend .pill[data-k]").forEach(b=>b.onclick=()=>{const k=b.dataset.k;sel.has(k)?sel.delete(k):sel.add(k);syncLegend();draw()});
 $("#legend .all").onclick=()=>{sel.clear();syncLegend();draw()};
-{const ics=new URL("events.ics",location.href);if(ics.protocol.startsWith("http")){const w="webcal://"+ics.host+ics.pathname;$("#acal").href=w;$("#gcal").href="https://calendar.google.com/calendar/r?cid="+encodeURIComponent(w)}}
+const slug=k=>k.replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"");
+function calLinks(file,label){const u=new URL(file,location.href);let g=file,a=file;if(u.protocol.startsWith("http")){a="webcal://"+u.host+u.pathname;g="https://calendar.google.com/calendar/r?cid="+encodeURIComponent(a)}
+ return `${label} <a href="${g}" target="_blank" rel="noopener">Google</a> · <a href="${a}">Apple / Outlook</a>`}
+function syncCal(){const ks=[...sel];$("#cal").innerHTML=!ks.length?"Add all events to your calendar: "+calLinks("events.ics",""):
+ "Add to your calendar: "+ks.map(k=>calLinks("events-"+slug(k)+".ics","<b>"+TYPES[k][1]+"</b>")).join(" &nbsp;|&nbsp; ")}
+syncCal();
 [...new Set(EVENTS.map(e=>e.town).filter(Boolean))].sort().forEach(v=>$("#town").insertAdjacentHTML("beforeend",`<option>${esc(v)}</option>`));
 const iso=d=>`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,"0")}-${String(d.getDate()).padStart(2,"0")}`;
 const fmt=d=>new Date(d+"T12:00:00").toLocaleDateString(undefined,{weekday:"short",month:"short",day:"numeric"});
@@ -133,6 +139,13 @@ def write_region(out_dir: Path, name: str, events: list[dict], problems: list[st
     (out_dir / "workshops.json").write_text(json.dumps(events, indent=1, ensure_ascii=False),
                                             encoding="utf-8")
     write_ics(out_dir / "events.ics", name, events)
+    # One feed per type, so people can subscribe to just the types they want
+    known = {"workshop", "sound bath / meditation", "series/course", "teacher training", "retreat",
+             "community / social", "kirtan / music", "other special event"}
+    for k in known:
+        sub = [e for e in events if (e.get("category") if e.get("category") in known else "other special event") == k]
+        slug = re.sub(r"[^a-z0-9]+", "-", k).strip("-")
+        write_ics(out_dir / f"events-{slug}.ics", f"{name}: {k}", sub)
 
 
 def write_home(docs: Path, regions: list[dict]):

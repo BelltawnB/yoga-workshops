@@ -1,0 +1,254 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//yoga-workshops//EN
+X-WR-CALNAME:Yoga Workshops in the North Carolina Triangle: workshop
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:07a719afe755@yoga-workshops
+DTSTAMP:20261213T190544Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:Hold the glow and Yoga
+LOCATION:1104 W Cabarrus St\, Raleigh
+DESCRIPTION:1:00 PM | USD 40 | Special yoga session titled Hold the Glow and Yoga at 1104 W Cabarrus St\, Raleigh.
+END:VEVENT
+BEGIN:VEVENT
+UID:027aaf4a73c7@yoga-workshops
+DTSTAMP:20261213T190544Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:Pride Flow with Forest
+LOCATION:Current Wellness\, Raleigh
+DESCRIPTION:11:00-12:00 PM | Forest | A Pride-themed flow class led by Forest at Current Wellness\, 11:00 am to 12:00 pm. | https://currentwellnessraleigh.com/our-events/
+URL:https://currentwellnessraleigh.com/our-events/
+END:VEVENT
+BEGIN:VEVENT
+UID:a54dd3665842@yoga-workshops
+DTSTAMP:20261213T190544Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Advanced Ballet Technique Master Class with Yevgeny Shlapko
+LOCATION:Monarch Movement Company\, Hillsborough
+DESCRIPTION:5:15-6:45 PM | Yevgeny Shlapko | $30 | Guest master class with Carolina Ballet principal dancer Yevgeny Shlapko\, followed by an optional solo photo shoot opportunity. | https://www.monarchmovementcompany.com/workshops
+URL:https://www.monarchmovementcompany.com/workshops
+END:VEVENT
+BEGIN:VEVENT
+UID:0519a9654ffb@yoga-workshops
+DTSTAMP:20261213T190544Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Hip Openers: A Special Yin Class
+LOCATION:Recess Yoga Carrboro\, Carrboro
+DESCRIPTION:7:30-9pm | Sarah | Regular class price | Special 90-minute Yin class focused on longer-held supported hip postures\, regularly priced with no extra cost for members.
+END:VEVENT
+BEGIN:VEVENT
+UID:ebec4af5ac11@yoga-workshops
+DTSTAMP:20261213T190544Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Find Light in the Darkness: Winter Solstice Yoga\, Journaling\, and Connection
+LOCATION:Yoga Off East\, American Tobacco Campus\, Bay 5\, Durham
+DESCRIPTION:Brittany U | Starting at $35.00 | Winter Solstice event combining candlelit yoga flow\, journaling reflection\, and community connection at Yoga Off East. | https://www.yogaoffeast.com/events
+URL:https://www.yogaoffeast.com/events
+END:VEVENT
+BEGIN:VEVENT
+UID:7f7e1043ec0b@yoga-workshops
+DTSTAMP:20261213T190544Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Kids Club: Family Yoga Workshop (Ages 4–9)
+LOCATION:Carrboro Yoga Company\, Carrboro
+DESCRIPTION:12:30-1:30 PM | Helen Dombalis | $25.00 | Family yoga workshop for children ages 4–9 and caregivers\, with partner poses\, games\, and mindfulness practices. | https://app.wellnessliving.com/rs/event/carolinayogacompany?k_business=130621&k_class_tab=38335
+URL:https://app.wellnessliving.com/rs/event/carolinayogacompany?k_business=130621&k_class_tab=38335
+END:VEVENT
+BEGIN:VEVENT
+UID:1f37216014b0@yoga-workshops
+DTSTAMP:20261213T190544Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Pelvic Mobility & Deep Core Stability Workshop
+LOCATION:The Yoga Loft\, Wake Forest
+DESCRIPTION:11:30 AM-12:30 PM | Jenn | $20 | An educational movement workshop with Jenn on pelvic mobility\, posture\, and deep core strength\, with Pilates exercises to take home. | https://www.theyogaloftwf.com/events/pelvic-mobility-deep-core-stability/
+URL:https://www.theyogaloftwf.com/events/pelvic-mobility-deep-core-stability/
+END:VEVENT
+BEGIN:VEVENT
+UID:b719f8e74cb7@yoga-workshops
+DTSTAMP:20261213T190544Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:Moon Salutations (108 Chandra Namaskara)
+LOCATION:Monarch Movement Company\, Hillsborough
+DESCRIPTION:A special 108 Moon Salutation practice traditionally performed on solstices and equinoxes to express gratitude and devotion. | https://www.monarchmovementcompany.com/workshops
+URL:https://www.monarchmovementcompany.com/workshops
+END:VEVENT
+BEGIN:VEVENT
+UID:3fe424ec7ec1@yoga-workshops
+DTSTAMP:20261213T190544Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:Tea & Tapping: Calming Holiday Stress
+LOCATION:Pittsboro Yoga\, Pittsboro
+DESCRIPTION:7:00-8:00 PM | Calming holiday stress session listed on the Pittsboro Yoga events calendar. | https://visitpittsboro.com/events/
+URL:https://visitpittsboro.com/events/
+END:VEVENT
+BEGIN:VEVENT
+UID:b7adbc99770e@yoga-workshops
+DTSTAMP:20261213T190544Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Root To Rise: Grounding and Growing in 2027
+LOCATION:Recess Yoga Durham\, Durham
+DESCRIPTION:12-2pm | Patty Adams | Sliding scale $30-$55 | Two-hour New Year workshop combining yoga asana\, reflection\, and sankalpa (intention) setting\, with optional partner postures.
+END:VEVENT
+BEGIN:VEVENT
+UID:fff556bec3de@yoga-workshops
+DTSTAMP:20261213T190544Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:New Year: Reboot + Restore
+LOCATION:Yoga Off East\, American Tobacco Campus\, Bay 5\, Durham
+DESCRIPTION:Melissa L | Starting at $45.00 | Special restorative yoga event to reset and restore at the start of the new year. | https://www.yogaoffeast.com/events
+URL:https://www.yogaoffeast.com/events
+END:VEVENT
+BEGIN:VEVENT
+UID:8a50d2c1e684@yoga-workshops
+DTSTAMP:20261213T190544Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:Intro to Sculpt & Stretch
+LOCATION:Bliss Body Yoga\, Raleigh
+DESCRIPTION:Mary S | Pricing starts at $45.00 | Intro to Sculpt & Stretch session at Bliss Body Yoga\, offered in-person and via livestream\, led by Mary S.
+END:VEVENT
+BEGIN:VEVENT
+UID:d8f9a8a5e4fb@yoga-workshops
+DTSTAMP:20261213T190544Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:Living with Intention: A 2027 Planning Ritual
+LOCATION:Yoga Off East\, American Tobacco Campus\, Bay 5\, Durham
+DESCRIPTION:Kim T | Starting at $45.00 | Special ritual event for setting intentions and planning for 2027 at Yoga Off East. | https://www.yogaoffeast.com/events
+URL:https://www.yogaoffeast.com/events
+END:VEVENT
+BEGIN:VEVENT
+UID:082b82dc9644@yoga-workshops
+DTSTAMP:20261213T190544Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Free Your Mind: Meeting the Stillness Beneath the Noise
+LOCATION:Recess Yoga Durham\, Durham
+DESCRIPTION:3-4:30pm | Daria | $35 | 90-minute somatic reset blending yin\, yoga nidra\, restorative yoga\, and pranayama to restore and reconnect.
+END:VEVENT
+BEGIN:VEVENT
+UID:e94b24b609ba@yoga-workshops
+DTSTAMP:20261213T190544Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Meditation Workshop (Vihangam Yoga)
+LOCATION:Athens Drive Community Library\, Raleigh
+DESCRIPTION:3:00 PM | Free | Free workshop teaching practical Vihangam Yoga meditation techniques for mental clarity\, focus and inner peace. | https://venunite.com/events/meditation-workshop-9
+URL:https://venunite.com/events/meditation-workshop-9
+END:VEVENT
+BEGIN:VEVENT
+UID:8dc69dbde22f@yoga-workshops
+DTSTAMP:20261213T190544Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Reiki and Yin
+LOCATION:Recess Yoga Carrboro\, Carrboro
+DESCRIPTION:7-8:30pm | Lauren and Sarah | $45 | 90-minute Yin Yoga and hands-off Reiki workshop focused on releasing stagnant emotions and balancing energy.
+END:VEVENT
+BEGIN:VEVENT
+UID:2c31ef5152bc@yoga-workshops
+DTSTAMP:20261213T190544Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:Sun + Moon: Vinyasa Flow and Yin
+LOCATION:Recess Yoga Carrboro\, Carrboro
+DESCRIPTION:7-8:30pm | Matt and Sarah | Sliding scale $20-$35 | 90-minute practice blending energizing vinyasa flow with long-held yin postures.
+END:VEVENT
+BEGIN:VEVENT
+UID:53c8231fb21e@yoga-workshops
+DTSTAMP:20261213T190544Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:FLOW: For Love of Wisdom
+LOCATION:Recess Yoga Carrboro\, Carrboro
+DESCRIPTION:1:30-3:30pm | Michael Johnson | $40 | Interactive all-levels vinyasa exploring yoga philosophy with music and steady ujjayi breathing.
+END:VEVENT
+BEGIN:VEVENT
+UID:97c9b222d5cf@yoga-workshops
+DTSTAMP:20261213T190544Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Beginner Tantric Rope
+LOCATION:Recess Yoga Durham\, Durham
+DESCRIPTION:1-4pm | Triangle Shibari and Aireal Weber | $99 per couple or $55 per person | Beginner introduction to tying as an energetic and relational practice using the four elements\, with a partner or solo. | https://recessyogastudio.com/events
+URL:https://recessyogastudio.com/events
+END:VEVENT
+BEGIN:VEVENT
+UID:838a7ac44c29@yoga-workshops
+DTSTAMP:20261213T190544Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270201
+SUMMARY:Breathwork & Gentle Yoga for Anxiety\, Stress and Inner Resilience
+LOCATION:Bliss Body Yoga\, Raleigh
+DESCRIPTION:Roxane B | $95 | Two-day breathwork and gentle yoga workshop for anxiety\, stress\, and inner resilience\, offered in-person and livestream\; CEUs available for yoga teachers.
+END:VEVENT
+BEGIN:VEVENT
+UID:d1949315a6cf@yoga-workshops
+DTSTAMP:20261213T190544Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:MY Foundations Workshop
+LOCATION:Midtown Yoga Durham\, Durham
+DESCRIPTION:2:00-3:30 PM | Althea & Nina | $30\; free for Midtown Yoga members | All-levels workshop on foundational alignment (Chaturanga\, Crescent Lunge) and breath-led Sun Salutations\, with Q+A\, at Midtown Yoga Durham.
+END:VEVENT
+BEGIN:VEVENT
+UID:26b8126aa811@yoga-workshops
+DTSTAMP:20261213T190544Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:Family Yoga: Move\, Breathe & Play
+LOCATION:Bliss Body Yoga\, Raleigh
+DESCRIPTION:Julia V | $40 | In-person family yoga session focused on moving\, breathing\, and playing together\, led by Julia V.
+END:VEVENT
+BEGIN:VEVENT
+UID:2165ecb402ee@yoga-workshops
+DTSTAMP:20261213T190544Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:Shibari Rope for Lovers: An Introduction to Sensual Rope
+LOCATION:Recess Yoga Durham\, Durham
+DESCRIPTION:4-6:30pm | Aaron and Joy of Triangle Shibari | $40 | 2.5-hour beginner rope bondage workshop covering safety\, foundational ties\, demo\, and social tying mixer. | https://recessyogastudio.com/events
+URL:https://recessyogastudio.com/events
+END:VEVENT
+BEGIN:VEVENT
+UID:e8b832655098@yoga-workshops
+DTSTAMP:20261213T190544Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:Partner Yoga: A Practice for Two
+LOCATION:Yoga Off East\, American Tobacco Campus\, Bay 5\, Durham
+DESCRIPTION:Melissa L | Starting at $50.00 | Special partner yoga event for two people at Yoga Off East. | https://www.yogaoffeast.com/events
+URL:https://www.yogaoffeast.com/events
+END:VEVENT
+BEGIN:VEVENT
+UID:e82b1d7141ee@yoga-workshops
+DTSTAMP:20261213T190544Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:De-Stress with Reiki and Restorative Yoga
+LOCATION:Bliss Body Yoga\, Raleigh
+DESCRIPTION:Rochelle E | $50 | In-person workshop combining Reiki and restorative yoga for stress relief\, led by Rochelle E.
+END:VEVENT
+BEGIN:VEVENT
+UID:368b29156890@yoga-workshops
+DTSTAMP:20261213T190544Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Restorative Yoga with Laura
+LOCATION:Breathing Space\, Fuquay-Varina
+DESCRIPTION:3:00-4:30 PM | Laura Parrett Davenport | $35/person | Restorative yoga session with cushions and blankets\, holding poses 15-20 minutes for deep rest\; pre-registration requested. | https://www.breathingspacefv.com/events-2-1/restorative-yoga-with-laura
+URL:https://www.breathingspacefv.com/events-2-1/restorative-yoga-with-laura
+END:VEVENT
+END:VCALENDAR
