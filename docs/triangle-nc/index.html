@@ -11,7 +11,7 @@ header,main,.controls{max-width:880px;margin:auto}header{padding:22px 16px 8px}
 h1{font-family:'DM Serif Display',serif;font-weight:400;color:var(--bark);font-size:30px;line-height:1.15;margin:0 0 4px}.subtitle{font-size:17px;color:var(--terra-deep);font-weight:500;margin-bottom:6px}
 .meta{color:var(--ink-soft);font-size:13px}.meta a{color:var(--terra-deep)}
 .legend{margin-top:10px}.pill{display:inline-block;font-size:12px;font-weight:500;padding:2px 9px;border-radius:99px;color:var(--c);background:color-mix(in srgb,var(--c) 14%,white);border:1px solid color-mix(in srgb,var(--c) 35%,white);margin:0 4px 4px 0}
-button.pill{font-family:inherit;cursor:pointer}button.pill.off{opacity:.35}
+button.pill{font-family:inherit;cursor:pointer}.legend.picking button.pill:not(.sel){opacity:.35}button.pill.sel{background:var(--c);color:#fff;border-color:var(--c)}button.pill.all{--c:#6B5D57}
 .controls{position:sticky;top:0;z-index:2;background:var(--cream);padding:8px 16px 10px;border-bottom:1px solid var(--line);display:flex;gap:8px;flex-wrap:wrap}
 .controls input,.controls select{font:inherit;padding:7px 10px;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink)}
 #q{flex:2;min-width:150px}.controls select{flex:1;min-width:0}
@@ -28,7 +28,7 @@ details{margin-top:30px;color:var(--ink-soft);font-size:13px}.empty{color:var(--
 </style></head><body>
 <header><h1>Yoga Workshops in the North Carolina Triangle</h1>
 <div class="subtitle">Carrboro + 40 miles</div>
-<div class="meta">Updated Dec 13, 2026 · <span id="count"></span> · <a href="events.ics">Subscribe as calendar</a></div>
+<div class="meta">Updated Dec 13, 2026 · <span id="count"></span> · Add to your calendar: <a id="gcal" href="events.ics" target="_blank" rel="noopener">Google</a> · <a id="acal" href="events.ics">Apple / Outlook</a></div>
 <div class="legend" id="legend"></div></header>
 <div class="controls">
 <input id="q" type="search" placeholder="Search title, teacher, studio…">
@@ -45,17 +45,20 @@ const TYPES={"workshop":["#C67B5C","Workshop"],"sound bath / meditation":["#8E7C
 const col=c=>(TYPES[c]||TYPES["other special event"])[0], nm=c=>(TYPES[c]||[0,c])[1];
 const $=s=>document.querySelector(s);
 const esc=s=>(s||"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-const off=new Set();
+const sel=new Set();
 const present=Object.keys(TYPES).filter(k=>EVENTS.some(e=>(TYPES[e.category]?e.category:"other special event")===k));
-$("#legend").innerHTML=present.map(k=>`<button class="pill" data-k="${k}" style="--c:${TYPES[k][0]}">${TYPES[k][1]}</button>`).join("");
-document.querySelectorAll("#legend .pill").forEach(b=>b.onclick=()=>{const k=b.dataset.k;off.has(k)?off.delete(k):off.add(k);b.classList.toggle("off");draw()});
+$("#legend").innerHTML=present.map(k=>`<button class="pill" data-k="${k}" style="--c:${TYPES[k][0]}">${TYPES[k][1]}</button>`).join("")+`<button class="pill all" hidden>Show all types</button>`;
+function syncLegend(){const L=$("#legend");L.classList.toggle("picking",sel.size>0);L.querySelectorAll(".pill[data-k]").forEach(b=>b.classList.toggle("sel",sel.has(b.dataset.k)));L.querySelector(".all").hidden=!sel.size}
+document.querySelectorAll("#legend .pill[data-k]").forEach(b=>b.onclick=()=>{const k=b.dataset.k;sel.has(k)?sel.delete(k):sel.add(k);syncLegend();draw()});
+$("#legend .all").onclick=()=>{sel.clear();syncLegend();draw()};
+{const ics=new URL("events.ics",location.href);if(ics.protocol.startsWith("http")){const w="webcal://"+ics.host+ics.pathname;$("#acal").href=w;$("#gcal").href="https://calendar.google.com/calendar/r?cid="+encodeURIComponent(w)}}
 [...new Set(EVENTS.map(e=>e.town).filter(Boolean))].sort().forEach(v=>$("#town").insertAdjacentHTML("beforeend",`<option>${esc(v)}</option>`));
 const iso=d=>`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,"0")}-${String(d.getDate()).padStart(2,"0")}`;
 const fmt=d=>new Date(d+"T12:00:00").toLocaleDateString(undefined,{weekday:"short",month:"short",day:"numeric"});
 const month=d=>new Date(d+"T12:00:00").toLocaleDateString(undefined,{month:"long",year:"numeric"});
 function draw(){
  const q=$("#q").value.toLowerCase(),t=$("#town").value,n=$("#onlynew").checked,f=$("#from").value,to=$("#to").value;
- const rows=EVENTS.filter(e=>!off.has(TYPES[e.category]?e.category:"other special event")&&(!t||e.town===t)&&(!n||e.is_new)&&
+ const rows=EVENTS.filter(e=>(!sel.size||sel.has(TYPES[e.category]?e.category:"other special event"))&&(!t||e.town===t)&&(!n||e.is_new)&&
    (!f||(e.end_date||e.start_date)>=f)&&(!to||e.start_date<=to)&&
    (!q||[e.title,e.teacher,e.venue,e.summary,e.town].join(" ").toLowerCase().includes(q)));
  $("#count").textContent=rows.length+" events";
