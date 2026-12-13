@@ -217,7 +217,10 @@ def run_region(region, cfg, args, ai, browser):
 
     if not args.no_email:
         base = os.getenv("PAGES_URL", "").rstrip("/")
-        notify.send_summary(region["name"], events, f"{base}/{region['slug']}/", len(problems))
+        try:
+            notify.send_summary(region["name"], events, f"{base}/{region['slug']}/", len(problems))
+        except Exception as e:  # never lose a run's results over email
+            print(f"Email failed: {e.__class__.__name__}: {e}")
     return events
 
 

@@ -31,7 +31,7 @@ def send_summary(region_name: str, events: list[dict], page_url: str, problems: 
     msg = MIMEMultipart("alternative")
     msg["Subject"], msg["From"], msg["To"] = subject, user, to
     msg.attach(MIMEText(html, "html"))
-    port = int(os.getenv("SMTP_PORT", "465"))
+    port = int((os.getenv("SMTP_PORT") or "465").strip())
     if port == 465:
         with smtplib.SMTP_SSL(host, port) as s:
             s.login(user, pw)

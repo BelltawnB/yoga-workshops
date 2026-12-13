@@ -66,6 +66,8 @@ def pick_event_links(base_url: str, links: list[tuple[str, str]], limit: int) ->
     base_host = urlparse(base_url).netloc.replace("www.", "")
     scored: dict[str, int] = {}
     for text, href in links:
+        if re.search(r"/export/|\.ics($|\?)|/login|/signin|/cart", href, re.I):
+            continue
         if not href.startswith("http") or href.split("#")[0].rstrip("/") == base_url.rstrip("/"):
             continue
         host = urlparse(href).netloc.replace("www.", "")
