@@ -14,20 +14,11 @@ def send_summary(region_name: str, events: list[dict], page_url: str, problems: 
     if not all([host, user, pw, to]):
         print("Email not configured; skipping.")
         return
-    new = [e for e in events if e.get("is_new")]
-    subject = f"Yoga workshops — {region_name}: {len(events)} upcoming, {len(new)} new"
-
-    rows = "".join(
-        f"<li><b>{escape(e['start_date'])}</b> — "
-        f"<a href='{escape(e.get('url') or page_url)}'>{escape(e['title'])}</a> "
-        f"<span style='color:#666'>· {escape(e.get('venue',''))}, {escape(e.get('town',''))}</span></li>"
-        for e in sorted(new, key=lambda e: e["start_date"])[:40]
-    ) or "<li>No new events since last month.</li>"
-    html = (f"<p><a href='{page_url}'>Open the full list ({len(events)} events)</a></p>"
-            f"<h3>New since last run</h3><ul>{rows}</ul>"
-            + (f"<p style='color:#a60'>{problems} sources had problems — see the bottom of the page.</p>"
-               if problems else ""))
-
+    new = sum(1 for e in events if e.get("is_new"))
+    subject = f"Yoga workshops updated: {new} new, {len(events)} upcoming"
+    html = (f"<p>The yoga workshop list for {escape(region_name)} has been updated.</p>"
+            f"<p><b>{new}</b> new since last month &middot; {len(events)} upcoming in total</p>"
+            f"<p><a href='{page_url}'>Open the list</a></p>")
     msg = MIMEMultipart("alternative")
     msg["Subject"], msg["From"], msg["To"] = subject, user, to
     msg.attach(MIMEText(html, "html"))
