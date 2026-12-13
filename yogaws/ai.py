@@ -58,7 +58,7 @@ Use full absolute URLs when a link is shown. If there are none, call record_even
 class AI:
     def __init__(self, cfg: dict):
         import anthropic
-        self.client = anthropic.Anthropic()
+        self.client = anthropic.Anthropic(timeout=180.0, max_retries=2)
         self.extract_model = cfg["models"]["extract"]
         self.search_model = cfg["models"]["search"]
         self.web_tool = {"type": cfg.get("web_search_tool", "web_search_20250305"),
